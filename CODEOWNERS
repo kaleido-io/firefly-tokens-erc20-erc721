@@ -1,3 +1,11 @@
 # SPDX-License-Identifier: Apache-2.0
 
-* @hyperledger/firefly-tokens-erc20-erc721-maintainers
+# Kaleido fork: FireFly maintainers own everything
+*                                     @kaleido-io/kaleido-firefly-maintainers
+
+# Dependency and CI files, which CVE patches change: the pipeline team can approve these too
+package.json                          @kaleido-io/kaleido-firefly-maintainers @kaleido-io/kaleido-owner-pipeline-maintenance
+package-lock.json                     @kaleido-io/kaleido-firefly-maintainers @kaleido-io/kaleido-owner-pipeline-maintenance
+Dockerfile                            @kaleido-io/kaleido-firefly-maintainers @kaleido-io/kaleido-owner-pipeline-maintenance
+/.trivyignore                         @kaleido-io/kaleido-firefly-maintainers @kaleido-io/kaleido-owner-pipeline-maintenance
+/.github/                             @kaleido-io/kaleido-firefly-maintainers @kaleido-io/kaleido-owner-pipeline-maintenance
